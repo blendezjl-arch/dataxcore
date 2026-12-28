@@ -30,9 +30,3 @@ const coma = (n, d) => n.toFixed(d).replace('.', ',');
   tar.forEach((c, i) => c.addEventListener('click', () => { if (!movio && i !== act) va(i); }));
   marca(0);
 }
-
-/* botones «Pedir una demostración»: número con indicativo del país, sin + ni espacios, y el mensaje que ya sale escrito */
-const WHATSAPP = { numero: '573028524568', mensaje: 'Hola, quiero pedir una demostración de DataXCore para el proceso de mi empresa.' };
-document.querySelectorAll('[data-wa]').forEach(b => {
-  b.href = `https://wa.me/${WHATSAPP.numero}?text=${encodeURIComponent(WHATSAPP.mensaje)}`; b.target = '_blank'; b.rel = 'noopener';
-});
