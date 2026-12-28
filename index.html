@@ -5,7 +5,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="base.css?v=41">
+<link rel="stylesheet" href="base.css?v=42">
 <style>
 :root{--f:"IBM Plex Sans",system-ui,sans-serif;--fd:"IBM Plex Sans Condensed","IBM Plex Sans",sans-serif;--u:clamp(10px,1vw,20px);--alerta:#CF4428;--luz:#FF5F40;--luzx:66%;--luzy:46%}
 /* portada */
@@ -302,9 +302,9 @@ body:not(.viva) .hoy{background:linear-gradient(#145A9E,#0B2D52 170px,#0B2D52 ca
 <section class="fin" id="demo"><div class="ancho"><div class="tx"><h2>Entérese, corrija y libere a tiempo</h2><p class="ent">Escríbanos y le mostramos DataXCore funcionando con su plan de muestreo.</p><a class="b w" href="#demo" data-wa>Pedir una demostración</a></div><img src="tanque-en-rango.webp" alt="" loading="lazy" width="900" height="1000"></div></section>
 <footer class="pie"><div class="ancho">
   <div class="arr"><div><img src="logo-blanco.svg" alt="DataXCore"><p>Registro y control de calidad para los procesos de su empresa</p></div><ul><li><a data-correo href="#demo"></a></li><li><a data-wa href="#demo">WhatsApp</a></li></ul></div>
-  <div class="aba"><span>© 2026 DataXCore. Todos los derechos reservados.</span><span>Los datos de esta página son de ejemplo.</span></div></div></footer>
-<script src="contacto.js?v=41"></script>
-<script src="base.js?v=41"></script>
+  <div class="aba"><span>© 2026 DataXCore. Todos los derechos reservados.</span></div></div></footer>
+<script src="contacto.js?v=42"></script>
+<script src="base.js?v=42"></script>
 <script>{ // pasos entre secciones: la bola baja por la línea, se convierte en la frase y sigue hasta el título
   const pasos = [...document.querySelectorAll('.paso')].map(e => ({ e, bola: e.querySelector('.bola'), tr: [...e.querySelectorAll('.tr')], p: e.querySelector('p') })); let pide = 0;
   const mueve = () => { pide = 0; const H = innerHeight; pasos.forEach(({ e, bola, tr, p }) => { const r = e.getBoundingClientRect(); if (r.top > H * 1.2 || r.bottom < -H * .2) return;
@@ -316,7 +316,7 @@ body:not(.viva) .hoy{background:linear-gradient(#145A9E,#0B2D52 170px,#0B2D52 ca
 }</script>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="d-tanque.js?v=41"></script>
+<script src="d-tanque.js?v=42"></script>
 <script>{ // plan de muestreo: se llena la semana, el analista escribe la acidez y ese punto del plan queda en coral
   const PLAN = { hoy: 2, dias: ['Lun 21', 'Mar 22', 'Mié 23', 'Jue 24', 'Vie 25', 'Sáb 26', 'Dom 27'], // hoy: posición del día actual, contando desde 0
     filas: [['Materia prima', [3, 3, 3, 3, 3, 3, 3], 3], ['Producto en proceso', [2, 2, 2, 2, 2, 2, 0], 2], ['Producto terminado', [2, 2, 2, 2, 2, 1, 0], 2], ['Insumos y empaques', [1, 0, 1, 0, 1, 0, 0], 1], ['Agua', [1, 1, 1, 1, 1, 1, 1], 0], ['Superficies y ambientes', [2, 0, 2, 0, 2, 0, 0], 0], ['Personal', [0, 0, 1, 0, 0, 0, 0], 0]], // nombre, análisis por día, hechos hoy
@@ -338,4 +338,4 @@ body:not(.viva) .hoy{background:linear-gradient(#145A9E,#0B2D52 170px,#0B2D52 ca
       quita('a1')(); en(P.hoy, quita('a2')); [...final].forEach((_, i) => en(P.escribe + i * P.tecla, () => campo.textContent = final.slice(0, i + 1))); en(P.juzga, quita('a3')); en(P.hilo, quita('a4')); en(P.llega, () => { quita('a5')(); cuenta(van); });
     }, { threshold: .3 }).observe(cuer); }
 }</script>
-<script src="d-puntos.js?v=41"></script></body></html>
+<script src="d-puntos.js?v=42"></script></body></html>
